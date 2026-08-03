@@ -1,4 +1,4 @@
-package com.civdevops.cyptoinfo.ui.theme
+package com.civdevops.cyptoinfo.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package com.civdevops.cyptoinfo.ui.theme
+package com.civdevops.cyptoinfo.presentation.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
@@ -20,7 +20,7 @@ private val LightColorPalette = lightColorScheme(
 )
 
 @Composable
-fun CryptoAppTheme(darkTheme: Boolean = true, content: @Composable() () -> Unit) {
+fun CryptoAppTheme(darkTheme: Boolean = true, content: @Composable () -> Unit) {
     val colors = if (darkTheme) {
         DarkColorPalette
     } else {

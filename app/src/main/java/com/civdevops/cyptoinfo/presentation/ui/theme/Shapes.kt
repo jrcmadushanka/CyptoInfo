@@ -1,4 +1,4 @@
-package com.civdevops.cyptoinfo.ui.theme
+package com.civdevops.cyptoinfo.presentation.ui.theme
 
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
