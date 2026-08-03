@@ -1,6 +1,5 @@
-package com.civdevops.cyptoinfo.ui.theme
+package com.civdevops.cyptoinfo.presentation.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
