@@ -9,14 +9,16 @@ private val DarkColorPalette = darkColorScheme(
     primary = LightPurple,
     background = DarkPurple,
     onBackground = TextWhite,
-    onPrimary = DarkPurple
+    onPrimary = DarkPurple,
+    secondary = TextWhite
 )
 
 private val LightColorPalette = lightColorScheme(
     primary = ColorPrimary,
     background = LightPurple,
     onBackground = MediumPurple,
-    onPrimary = DarkPurple
+    onPrimary = DarkPurple,
+    secondary = MediumPurple
 )
 
 @Composable
