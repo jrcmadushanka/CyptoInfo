@@ -1,5 +1,3 @@
-@file:Suppress("unused")
-
 package com.civdevops.cyptoinfo.common
 
 sealed class Resource<T>(val data: T? = null, val message: String? = null) {

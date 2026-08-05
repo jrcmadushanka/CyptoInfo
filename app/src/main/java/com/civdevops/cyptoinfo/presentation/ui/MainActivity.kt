@@ -12,7 +12,9 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.civdevops.cyptoinfo.common.Constants
 import com.civdevops.cyptoinfo.presentation.Screen
+import com.civdevops.cyptoinfo.presentation.coindetails.CoinDetailsScreen
 import com.civdevops.cyptoinfo.presentation.coinlist.CoinListScreen
 import com.civdevops.cyptoinfo.presentation.ui.theme.CryptoAppTheme
 import dagger.hilt.android.AndroidEntryPoint
@@ -35,6 +37,10 @@ class MainActivity : ComponentActivity() {
                     ) {
                         composable(route = Screen.CoinListScreen.route) {
                             CoinListScreen(navController = navController)
+                        }
+
+                        composable(route = Screen.CoinDetailsScreen.route + "/{${Constants.PARAM_COIN_ID}}") {
+                            CoinDetailsScreen()
                         }
                     }
                 }

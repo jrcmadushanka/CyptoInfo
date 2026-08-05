@@ -24,7 +24,7 @@ fun CoinListScreen(
         LazyColumn(modifier = Modifier.fillMaxSize()) {
             items(state.coins) { coin ->
                 CoinListItem(coin = coin,) {
-                    navController.navigate(Screen.CoinListScreen.route + "/${coin.id}")
+                    navController.navigate(Screen.CoinDetailsScreen.route + "/${coin.id}")
                 }
             }
         }

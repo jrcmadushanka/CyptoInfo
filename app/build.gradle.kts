@@ -54,6 +54,8 @@ dependencies {
     implementation(libs.squareup.retrofit2.retrofit)
     implementation(libs.squareup.retrofit2.converter.gson)
     implementation(libs.google.dagger.hilt.android)
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
 
     ksp(libs.hilt.android.compiler)
     ksp(libs.androidx.hilt.compiler)
